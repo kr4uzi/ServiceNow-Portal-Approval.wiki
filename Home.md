@@ -1,5 +1,5 @@
 1. Install App
-2. A comment is now required upon rejecting an approval
+2. A comment is now required upon rejecting an approval on all OOTB pages (including Employee Center)
 3. Done
 
 Example Reject-Scenario
