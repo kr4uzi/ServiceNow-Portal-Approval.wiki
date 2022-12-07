@@ -1,5 +1,5 @@
 1. Install App
-2. A comment is not required upon rejecting an approval
+2. A comment is now required upon rejecting an approval
 3. Done
 
 Example Reject-Scenario
